@@ -38,6 +38,12 @@ jobs:
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
 
+      # Arcade games played on the contribution grid
+      - uses: abozanona/pacman-contribution-graph@v5.3.2
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: pacman,breakout,galaga
+
       - name: Commit generated graphics
         run: |
           git config user.name "github-actions[bot]"

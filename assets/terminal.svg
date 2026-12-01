@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/><stop offset="0.5" stop-color="#d2a8ff"/><stop offset="1" stop-color="#3fb950"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'JetBrains Mono','Fira Code',Consolas,Menlo,monospace; font-size: 16px; }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .border { stroke-dasharray: 60 20; animation: dash 6s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -800; } }
+  </style>
+  <rect x="2" y="2" width="756" height="296" rx="14" fill="url(#bg)"/>
+  <rect class="border" x="2" y="2" width="756" height="296" rx="14" fill="none" stroke="url(#glow)" stroke-width="2"/>
+  <circle cx="26" cy="24" r="6" fill="#ff5f57"/><circle cx="46" cy="24" r="6" fill="#febc2e"/><circle cx="66" cy="24" r="6" fill="#28c840"/>
+  <text x="380.0" y="29" text-anchor="middle" fill="#8b949e" style="font-size:13px">lasha@tbilisi: ~</text>
+  
+  <clipPath id="c0"><rect x="28" y="60" height="26" width="0">
+    <animate attributeName="width" values="0;0;38.4;96.0;96.0;0" keyTimes="0;0.0375;0.0380;0.0688;0.97;1" dur="16.0s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <text x="28" y="78" clip-path="url(#c0)" xml:space="preserve"><tspan fill="#3fb950">➜</tspan> <tspan fill="#58a6ff">~</tspan> <tspan fill="#e6edf3">whoami</tspan></text>
+  <clipPath id="c1"><rect x="28" y="88" height="26" width="0">
+    <animate attributeName="width" values="0;0;509.59999999999997;509.59999999999997;0" keyTimes="0;0.0906;0.0938;0.97;1" dur="16.0s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <text x="28" y="106" clip-path="url(#c1)" xml:space="preserve"><tspan fill="#d2a8ff">lasha · senior software engineer · tbilisi, georgia</tspan></text>
+  <clipPath id="c2"><rect x="28" y="122" height="26" width="0">
+    <animate attributeName="width" values="0;0;38.4;163.2;163.2;0" keyTimes="0;0.1250;0.1255;0.1738;0.97;1" dur="16.0s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <text x="28" y="140" clip-path="url(#c2)" xml:space="preserve"><tspan fill="#3fb950">➜</tspan> <tspan fill="#58a6ff">~</tspan> <tspan fill="#e6edf3">cat focus.txt</tspan></text>
+  <clipPath id="c3"><rect x="28" y="150" height="26" width="0">
+    <animate attributeName="width" values="0;0;615.1999999999999;615.1999999999999;0" keyTimes="0;0.1956;0.1988;0.97;1" dur="16.0s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <text x="28" y="168" clip-path="url(#c3)" xml:space="preserve"><tspan fill="#d2a8ff">backend systems  ·  AI infrastructure  ·  platform engineering</tspan></text>
+  <clipPath id="c4"><rect x="28" y="184" height="26" width="0">
+    <animate attributeName="width" values="0;0;38.4;134.4;134.4;0" keyTimes="0;0.2300;0.2305;0.2675;0.97;1" dur="16.0s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <text x="28" y="202" clip-path="url(#c4)" xml:space="preserve"><tspan fill="#3fb950">➜</tspan> <tspan fill="#58a6ff">~</tspan> <tspan fill="#e6edf3">ls ~/stack</tspan></text>
+  <clipPath id="c5"><rect x="28" y="212" height="26" width="0">
+    <animate attributeName="width" values="0;0;567.1999999999999;567.1999999999999;0" keyTimes="0;0.2894;0.2925;0.97;1" dur="16.0s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <text x="28" y="230" clip-path="url(#c5)" xml:space="preserve"><tspan fill="#d2a8ff">python  typescript  go  rust  pytorch  docker  kubernetes</tspan></text>
+  <clipPath id="c6"><rect x="28" y="246" height="26" width="0">
+    <animate attributeName="width" values="0;0;38.4;153.6;153.6;0" keyTimes="0;0.3237;0.3242;0.3687;0.97;1" dur="16.0s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <text x="28" y="264" clip-path="url(#c6)" xml:space="preserve"><tspan fill="#3fb950">➜</tspan> <tspan fill="#58a6ff">~</tspan> <tspan fill="#e6edf3">echo $STATUS</tspan></text>
+  <clipPath id="c7"><rect x="28" y="274" height="26" width="0">
+    <animate attributeName="width" values="0;0;288.8;288.8;0" keyTimes="0;0.3906;0.3937;0.97;1" dur="16.0s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <text x="28" y="292" clip-path="url(#c7)" xml:space="preserve"><tspan fill="#d2a8ff">building things that scale ⚡</tspan></text>
+  <rect class="cur" x="28" y="308" width="10" height="20" fill="#58a6ff"/>
+</svg>
