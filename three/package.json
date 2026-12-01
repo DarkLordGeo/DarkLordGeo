@@ -1,0 +1,17 @@
+{
+  "name": "profile-three",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/scene.js --bundle --format=iife --global-name=ContribScene --minify --outfile=dist/scene.js",
+    "fetch": "node src/fetch-contributions.mjs",
+    "render": "node src/render.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "playwright-core": "^1.49.0"
+  }
+}

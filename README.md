@@ -1,4 +1,6 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:d2a8ff&height=200&section=header&text=Lasha%20Ergeshidze&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Senior%20Software%20Engineer%20%E2%80%A2%20Tbilisi%20%F0%9F%87%AC%F0%9F%87%AA&descAlignY=58&descSize=18" alt="Header" />
+<p align="center">
+  <img src="./assets/matrix.svg" alt="DarkLordGeo matrix banner" width="100%" />
+</p>
 
 <div align="center">
 
@@ -10,6 +12,22 @@
 
 <p align="center">
   <img src="./assets/terminal.svg" alt="whoami terminal animation" width="760" />
+</p>
+
+### 🏙️ My contributions as a neon city (three.js)
+
+<p align="center">
+  <a href="https://darklordgeo.github.io/">
+    <img src="./assets/contrib-3d.webp" alt="three.js 3D contribution city" width="100%" />
+  </a>
+  <br/>
+  <sub>Rendered with three.js + bloom in headless Chrome by a GitHub Action, rebuilt every 12h from live data · <a href="https://darklordgeo.github.io/">open the interactive version ↗</a></sub>
+</p>
+
+### 🧠 Forward pass
+
+<p align="center">
+  <img src="./assets/neural.svg" alt="Neural network animation" width="760" />
 </p>
 
 ### 🛠️ Languages & tools

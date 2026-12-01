@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>DarkLordGeo · 3D contributions</title>
+<style>
+  html,body{margin:0;height:100%;background:#0d1117;overflow:hidden;font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;color:#e6edf3}
+  canvas{display:block;width:100vw;height:100vh;cursor:grab}
+  canvas:active{cursor:grabbing}
+  #hud{position:fixed;left:24px;top:20px;pointer-events:none}
+  #hud h1{margin:0;font-size:22px;text-shadow:0 0 18px #58a6ff}
+  #hud p{margin:6px 0 0;color:#d2a8ff;font-size:14px}
+  #tip{position:fixed;right:20px;bottom:16px;color:#8b949e;font-size:12px}
+  #tip a{color:#58a6ff}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud"><h1 id="t">@DarkLordGeo</h1><p id="s">loading…</p></div>
+<div id="tip">drag to orbit · scroll to zoom · <a href="https://github.com/DarkLordGeo">back to GitHub</a></div>
+<script src="scene.js"></script>
+<script>
+(async () => {
+  const data = await (await fetch('contributions.json', { cache: 'no-cache' })).json();
+  document.getElementById('s').textContent = `${data.total.toLocaleString('en-US')} contributions · ${data.range}`;
+  const c = document.getElementById('c');
+  const s = ContribScene.create(c, data, { width: innerWidth, height: innerHeight, interactive: true, pixelRatio: Math.min(devicePixelRatio, 2) });
+  addEventListener('resize', () => s.resize(innerWidth, innerHeight));
+  const t0 = performance.now();
+  (function loop(now) {
+    s.controls.update();
+    s.frame(((now - t0) / 8000) % 1, { orbit: false });
+    requestAnimationFrame(loop);
+  })(t0);
+})();
+</script>
+</body>
+</html>
