@@ -102,11 +102,11 @@ export function create(canvas, data, opts = {}) {
     for (let di = 0; di < D; di++) {
       const day = wk.find(d => d.weekday === di);
       const count = day ? day.count : 0;
-      const norm = count / maxCount;
-      const h = count === 0 ? 0.08 : 0.35 + Math.pow(norm, 0.6) * 6;
+      const norm = Math.log1p(count) / Math.log1p(maxCount);   // log scale: spikes don't flatten the rest
+      const h = count === 0 ? 0.08 : 0.5 + norm * 6;
       const x = (wi - (W - 1) / 2) * SP;
       const z = (di - (D - 1) / 2) * SP;
-      const col = count === 0 ? new THREE.Color('#161b22') : rampColor(Math.pow(norm, 0.7));
+      const col = count === 0 ? new THREE.Color('#161b22') : rampColor(norm);
       cells.push({ x, z, h, count, col, exists: !!day });
     }
   });
